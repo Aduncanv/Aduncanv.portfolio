@@ -253,12 +253,22 @@ h2{
 
 /* Endorsement Card Styles */
 
+/* Endorsement Card Styles */
+
+.doc-cards-grid{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:24px;
+  margin-top:32px
+}
+
 .doc-card{
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
   background:var(--card);
   border:1px solid var(--line);
-  padding:36px;
-  max-width:680px;
-  margin-top:24px;
+  padding:32px;
   transition:.2s
 }
 
@@ -278,7 +288,7 @@ h2{
 }
 
 .doc-card h3{
-  font-size:1.5rem;
+  font-size:1.35rem;
   margin:0 0 10px
 }
 
@@ -286,6 +296,10 @@ h2{
   color:var(--muted);
   margin:0 0 24px;
   font-size:1rem
+}
+
+.doc-card .btn{
+  margin-top:auto
 }
 
 /* Work Sample Card Styles */
@@ -389,7 +403,8 @@ footer{
 
 @media(max-width:960px){
   .sheets-container,
-  .sample-cards-grid{
+  .sample-cards-grid,
+  .doc-cards-grid{
     grid-template-columns:1fr
   }
 
@@ -802,17 +817,21 @@ footer{
 
 <!-- 6. ENDORSEMENTS -->
 
+<!-- 6. ENDORSEMENTS -->
+
 <section id="recommendations">
   <div class="wrap">
     <div class="eyebrow">Endorsements</div>
-    <h2>Letter of Recommendation</h2>
+    <h2>Letters of Recommendation</h2>
 
     <p class="section-intro">
-      Formal reference highlighting operational impact, project execution, and leadership.
+      Formal references highlighting operational impact, project execution, and leadership.
     </p>
 
-    <div class="doc-card">
-      <div class="doc-card-body">
+    <div class="doc-cards-grid">
+
+      <!-- Endorsement 1 -->
+      <div class="doc-card">
         <div class="doc-badge">Official Reference</div>
         <h3>Professional Endorsement</h3>
         <p>Read the complete letter detailing my work ethic, adaptability, and cross-functional leadership in high-execution environments.</p>
@@ -824,6 +843,21 @@ footer{
           View Full Letter ↗
         </a>
       </div>
+
+      <!-- Endorsement 2 -->
+      <div class="doc-card">
+        <div class="doc-badge">Official Reference</div>
+        <h3>Second Endorsement</h3>
+        <p>Brief summary of who wrote this letter or what strengths it highlights.</p>
+
+        <a class="btn primary"
+           href="PASTE_YOUR_LINK_HERE"
+           target="_blank"
+           rel="noopener noreferrer">
+          View Full Letter ↗
+        </a>
+      </div>
+
     </div>
   </div>
 </section>
